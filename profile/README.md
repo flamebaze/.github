@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Flamebase&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=The%20open-source%20Firebase%20alternative&descAlignY=58&descSize=18" width="100%" alt="Flamebase" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Flamebaze&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=The%20open-source%20Firebase%20alternative&descAlignY=58&descSize=18" width="100%" alt="Flamebaze" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF7A18&center=true&vCenter=true&width=600&height=50&lines=Built+in+Rust+%F0%9F%A6%80;Firebase+SDK+compatible;Your+server%2C+your+data;No+per-query+billing" alt="Typing animation" />
 
@@ -8,7 +8,7 @@
 
 ## Hi there 👋
 
-**Flamebase** is an open-source backend platform and Firebase alternative, built in Rust with the aim of being faster and better. Host it yourself, keep control of your data and services, and pay only for your server.
+**Flamebaze** is an open-source backend platform and Firebase alternative, built in Rust with the aim of being faster and better. Host it yourself, keep control of your data and services, and pay only for your server.
 
 ## 🔥 Services
 
@@ -18,15 +18,15 @@
 
 ## 🔌 Firebase SDK Compatible
 
-Our [JS SDK](https://github.com/flamebase-org/flamebase-js-sdk) is a fork of `firebase-js-sdk` with only a few lines changed, and the backend also works with the actual Firebase SDK.
+Our [JS SDK](https://github.com/flamebaze/flamebaze-js-sdk) is a fork of `firebase-js-sdk` with only a few lines changed, and the backend also works with the actual Firebase SDK.
 
 ## 📚 Repositories
 
 | Repository | What's inside |
 |---|---|
-| [flamebase](https://github.com/flamebase-org/flamebase) | Monorepo for all four services |
-| [flamebase-js-sdk](https://github.com/flamebase-org/flamebase-js-sdk) | JavaScript SDK |
-| [installer](https://github.com/flamebase-org/installer) | One-command installation |
+| [flamebaze](https://github.com/flamebaze/flamebaze) | Monorepo for all four services |
+| [flamebaze-js-sdk](https://github.com/flamebaze/flamebaze-js-sdk) | JavaScript SDK |
+| [installer](https://github.com/flamebaze/installer) | One-command installation |
 
 ## 🛠️ Tech Stack
 
